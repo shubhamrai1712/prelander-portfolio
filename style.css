@@ -1,0 +1,58 @@
+:root {
+  --bg:#f8fafc;--card:#fff;--accent:#0f766e;
+  --text-dark:#1e293b;--text-light:#64748b;
+  --border:#e2e8f0;--radius:12px;
+  --shadow:0 3px 12px rgba(0,0,0,0.08);
+}
+
+body{font-family:"Poppins",sans-serif;background:var(--bg);color:var(--text-dark);margin:0;}
+header{background:linear-gradient(135deg,#0f766e,#115e59);color:#fff;text-align:center;padding:50px 20px;border-radius:0 0 40px 40px;box-shadow:0 6px 20px rgba(0,0,0,0.15);}
+h1{margin:0;font-size:30px;}
+.subtitle{font-size:15px;color:#d1fae5;margin-top:8px;}
+.action-buttons{margin-top:20px;}
+.action-buttons button{margin:5px;padding:10px 16px;font-size:14px;border:none;border-radius:8px;cursor:pointer;background:#fff;color:#0f766e;font-weight:600;transition:0.3s;}
+.action-buttons button:hover{background:#d1fae5;}
+
+section.vertical{max-width:1200px;margin:60px auto;padding:0 20px;}
+.vertical h2{font-size:28px;color:var(--accent);margin-bottom:10px;border-bottom:3px solid var(--accent);display:inline-block;padding-bottom:6px;}
+.category-block{margin-top:25px;}
+.category-block h3{font-size:20px;margin-bottom:16px;padding-left:10px;border-left:4px solid var(--accent);color:var(--text-dark);}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px;}
+
+.card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;transition:.25s;position:relative;}
+.card:hover{transform:translateY(-6px) scale(1.02);box-shadow:0 8px 20px rgba(0,0,0,0.12);}
+.card img{width:100%;height:160px;object-fit:cover;}
+.card-content{padding:16px;}
+.card-content h4{margin:0 0 6px;font-size:15px;font-weight:600;}
+.card-content p{margin:0;font-size:13px;color:var(--text-light);}
+.card a{display:block;text-align:right;padding:10px 14px;text-decoration:none;color:var(--accent);font-weight:500;}
+
+/* Wishlist Heart */
+.wishlist-btn{position:absolute;top:10px;right:10px;background:#fff;border:none;border-radius:50%;width:34px;height:34px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,0.1);transition:0.3s;}
+.wishlist-btn:hover{transform:scale(1.1);}
+.wishlist-btn.active{background:#f87171;color:white;}
+
+footer{text-align:center;padding:35px;color:var(--text-light);border-top:1px solid var(--border);background:#fff;margin-top:70px;font-size:15px;}
+@media(max-width:768px){header{padding:40px 15px;}h1{font-size:24px;}}
+
+.search-container {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+#searchInput {
+  width: 80%;
+  max-width: 500px;
+  padding: 12px 16px;
+  font-size: 15px;
+  border: none;
+  border-radius: 10px;
+  outline: none;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+  transition: 0.3s;
+}
+
+#searchInput:focus {
+  box-shadow: 0 0 0 3px #99f6e4;
+}
